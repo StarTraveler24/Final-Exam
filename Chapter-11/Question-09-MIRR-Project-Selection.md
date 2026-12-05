@@ -1,0 +1,3 @@
+# Chapter 11 — Question 9: MIRR of value-maximizing project
+Two equally risky mutually exclusive projects, WACC 8%. Cash flows for years 0–4: X: -1000, 90, 320, 400, 650; Y: -1000, 1000, 90, 50, 45. Find MIRR of the project maximizing shareholder value, rounded to two decimals.
+NPV X = 152.98; NPV Y = 75.85. Select X by highest NPV. Compound positive cash flows to year 4 at 8%, divide by 1000, take fourth root and subtract 1. MIRR = 11.91%.
